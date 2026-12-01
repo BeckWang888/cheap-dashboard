@@ -53,7 +53,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "SMH": {
    "state": "轉折初現",
@@ -72,7 +72,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -434,7 +434,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "MAGX": {
    "state": "轉折初現",
@@ -647,7 +647,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -863,7 +863,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -998,9 +998,9 @@
   "VT|cross50": "2026-11-17",
   "TSLA|trough已確認": "2026-10-31",
   "SNDK|cross80": "2026-11-20",
-  "SNDK|sweet": "2026-11-20",
+  "SNDK|sweet": "2026-12-02",
   "SNXX|cross80": "2026-11-20",
-  "SNXX|sweet": "2026-11-20",
+  "SNXX|sweet": "2026-12-02",
   "ANTW|cross80": "2026-11-20",
   "ANTW|sweet": "2026-11-28",
   "00830.TW|cross80": "2026-11-16",
@@ -1061,6 +1061,16 @@
     "PLTR",
     "trough形成中",
     "月線 MACD 谷底（形成中，強勢谷底・站上年線）"
+   ],
+   [
+    "SNDK",
+    "sweet",
+    "進入甜蜜點（分數 ≥ 80）"
+   ],
+   [
+    "SNXX",
+    "sweet",
+    "進入甜蜜點（分數 ≥ 80）"
    ]
   ],
   "last": "2026-12-01"
