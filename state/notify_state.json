@@ -45,7 +45,7 @@
    "sweet": false
   },
   "SNDK": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -133,9 +133,9 @@
    "sweet": false
   },
   "TSLA": {
-   "state": "強勢谷底",
+   "state": "未進便宜區",
    "heat": "",
-   "trough": "已確認",
+   "trough": "",
    "armed": {
     "20": true,
     "50": true,
@@ -226,13 +226,13 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
   },
   "00892.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -284,7 +284,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00995A.TW": {
    "state": "轉折初現",
@@ -415,18 +415,18 @@
    "sweet": false
   },
   "SKUU": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
   },
   "SNXX": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -492,7 +492,7 @@
    "sweet": false
   },
   "VWRA.L": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -578,7 +578,7 @@
   "AMZN": {
    "state": "強勢谷底",
    "heat": "",
-   "trough": "形成中",
+   "trough": "已確認",
    "armed": {
     "20": true,
     "50": true,
@@ -675,7 +675,7 @@
    "sweet": false
   },
   "WLDU": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -738,7 +738,7 @@
   },
   "PANW": {
    "state": "未進便宜區",
-   "heat": "過熱",
+   "heat": "",
    "trough": "",
    "armed": {
     "20": true,
@@ -803,7 +803,7 @@
    "sweet": false
   },
   "BE": {
-   "state": "觀察中",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
@@ -814,15 +814,15 @@
    "sweet": false
   },
   "VST": {
-   "state": "重點觀察",
+   "state": "轉折初現",
    "heat": "",
-   "trough": "已確認",
+   "trough": "",
    "armed": {
     "20": false,
     "50": false,
     "80": true
    },
-   "sweet": true
+   "sweet": false
   },
   "COHR": {
    "state": "轉折初現",
@@ -1056,7 +1056,7 @@
  },
  "digest": {
   "pending": [],
-  "last": "2026-11-30"
+  "last": "2026-12-01"
  },
  "plan": {
   "sig": {
