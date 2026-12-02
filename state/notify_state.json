@@ -636,7 +636,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -1056,24 +1056,8 @@
   "美股": 1
  },
  "digest": {
-  "pending": [
-   [
-    "PLTR",
-    "trough形成中",
-    "月線 MACD 谷底（形成中，強勢谷底・站上年線）"
-   ],
-   [
-    "SNDK",
-    "sweet",
-    "進入甜蜜點（分數 ≥ 80）"
-   ],
-   [
-    "SNXX",
-    "sweet",
-    "進入甜蜜點（分數 ≥ 80）"
-   ]
-  ],
-  "last": "2026-12-01"
+  "pending": [],
+  "last": "2026-12-02"
  },
  "plan": {
   "sig": {
