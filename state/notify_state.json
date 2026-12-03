@@ -51,9 +51,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "SMH": {
    "state": "轉折初現",
@@ -432,9 +432,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "MAGX": {
    "state": "轉折初現",
@@ -609,7 +609,7 @@
    "sweet": false
   },
   "ANTW": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -997,9 +997,9 @@
   "MAGX|cross50": "2026-11-10",
   "VT|cross50": "2026-11-17",
   "TSLA|trough已確認": "2026-10-31",
-  "SNDK|cross80": "2026-11-20",
+  "SNDK|cross80": "2026-12-04",
   "SNDK|sweet": "2026-12-02",
-  "SNXX|cross80": "2026-11-20",
+  "SNXX|cross80": "2026-12-04",
   "SNXX|sweet": "2026-12-02",
   "ANTW|cross80": "2026-11-20",
   "ANTW|sweet": "2026-11-28",
@@ -1056,7 +1056,18 @@
   "美股": 1
  },
  "digest": {
-  "pending": [],
+  "pending": [
+   [
+    "SNDK",
+    "cross80",
+    "跨上 80"
+   ],
+   [
+    "SNXX",
+    "cross80",
+    "跨上 80"
+   ]
+  ],
   "last": "2026-12-03"
  },
  "plan": {
