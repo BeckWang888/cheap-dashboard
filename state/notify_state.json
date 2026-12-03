@@ -836,9 +836,9 @@
    "sweet": false
   },
   "MSTR": {
-   "state": "重點觀察",
+   "state": "觀察中",
    "heat": "",
-   "trough": "形成中",
+   "trough": "",
    "armed": {
     "20": false,
     "50": false,
