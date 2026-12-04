@@ -72,7 +72,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -112,7 +112,7 @@
   },
   "IBB": {
    "state": "未進便宜區",
-   "heat": "過熱",
+   "heat": "",
    "trough": "",
    "armed": {
     "20": true,
@@ -144,7 +144,7 @@
    "sweet": false
   },
   "AMD": {
-   "state": "轉折初現",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
@@ -360,18 +360,18 @@
    "sweet": false
   },
   "AU9901.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
   "GOOG": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -393,7 +393,7 @@
    "sweet": false
   },
   "AMDC": {
-   "state": "轉折初現",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
@@ -415,12 +415,12 @@
    "sweet": false
   },
   "SKUU": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -481,12 +481,12 @@
    "sweet": false
   },
   "VT": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -620,13 +620,13 @@
    "sweet": false
   },
   "00708L.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -653,7 +653,7 @@
    "sweet": false
   },
   "QQQI": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -664,7 +664,7 @@
    "sweet": false
   },
   "VTI": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -675,12 +675,12 @@
    "sweet": false
   },
   "WLDU": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -692,9 +692,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "CRM": {
    "state": "觀察中",
@@ -705,7 +705,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "RBLX": {
    "state": "未進便宜區",
@@ -885,7 +885,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -896,7 +896,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -995,7 +995,7 @@
   "009801.TW|cross50": "2026-12-04",
   "00757.TW|cross50": "2026-12-04",
   "MAGX|cross50": "2026-12-04",
-  "VT|cross50": "2026-11-17",
+  "VT|cross50": "2026-12-05",
   "TSLA|trough已確認": "2026-10-31",
   "SNDK|cross80": "2026-12-04",
   "SNDK|sweet": "2026-12-02",
@@ -1050,7 +1050,7 @@
   "TW": 0
  },
  "groups": {
-  "半導體/AI": 26,
+  "半導體/AI": 24,
   "記憶體": 1,
   "半導體": 1,
   "美股": 1
@@ -1104,6 +1104,11 @@
    ],
    [
     "MAGX",
+    "cross50",
+    "跨上 50"
+   ],
+   [
+    "VT",
     "cross50",
     "跨上 50"
    ]
