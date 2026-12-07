@@ -237,7 +237,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -260,12 +260,12 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "00941.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -309,7 +309,7 @@
    "sweet": false
   },
   "00662.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -320,18 +320,18 @@
    "sweet": false
   },
   "009800.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
   },
   "009801.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -342,7 +342,7 @@
    "sweet": false
   },
   "00757.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -420,7 +420,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -492,7 +492,7 @@
    "sweet": false
   },
   "VWRA.L": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -977,7 +977,7 @@
   "00631L.TW|cross50": "2026-10-30",
   "00663L.TW|cross50": "2026-10-30",
   "00685L.TW|cross50": "2026-10-30",
-  "00892.TW|cross50": "2026-10-30",
+  "00892.TW|cross50": "2026-12-07",
   "AU9901.TW|cross80": "2026-12-04",
   "0052.TW|cross50": "2026-12-04",
   "GOOG|cross80": "2026-11-16",
@@ -1003,9 +1003,9 @@
   "SNXX|sweet": "2026-12-02",
   "ANTW|cross80": "2026-11-20",
   "ANTW|sweet": "2026-11-28",
-  "00830.TW|cross80": "2026-11-16",
-  "00830.TW|sweet": "2026-11-25",
-  "009800.TW|cross50": "2026-11-16",
+  "00830.TW|cross80": "2026-12-07",
+  "00830.TW|sweet": "2026-12-07",
+  "009800.TW|cross50": "2026-12-07",
   "0050.TW|cross80": "2026-11-25",
   "0050.TW|sweet": "2026-11-25",
   "00631L.TW|cross80": "2026-11-25",
@@ -1057,7 +1057,7 @@
  },
  "digest": {
   "pending": [],
-  "last": "2026-12-05"
+  "last": "2026-12-07"
  },
  "plan": {
   "sig": {
