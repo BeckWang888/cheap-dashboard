@@ -128,9 +128,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "TSLA": {
    "state": "轉折初現",
@@ -138,7 +138,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -409,7 +409,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -464,7 +464,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -525,11 +525,11 @@
    "sweet": true
   },
   "META": {
-   "state": "轉折初現",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": false,
+    "20": true,
     "50": true,
     "80": true
    },
@@ -609,7 +609,7 @@
    "sweet": false
   },
   "ANTW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -692,7 +692,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -738,7 +738,7 @@
   },
   "PANW": {
    "state": "未進便宜區",
-   "heat": "過熱",
+   "heat": "嚴重過熱",
    "trough": "",
    "armed": {
     "20": true,
@@ -803,11 +803,11 @@
    "sweet": false
   },
   "BE": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
@@ -905,7 +905,7 @@
  "sent": {
   "TSLA|trough形成中": "2026-10-31",
   "GGLL|confirm": "2026-10-17",
-  "TSLA|cross50": "2026-11-21",
+  "TSLA|cross50": "2026-12-09",
   "台股市場|market": "2026-10-03",
   "AU9901.TW|sweet": "2026-12-04",
   "GOOG|confirm": "2026-10-15",
@@ -1018,9 +1018,9 @@
   "00947.TW|sweet": "2026-11-25",
   "00892.TW|cross80": "2026-11-17",
   "00892.TW|sweet": "2026-11-17",
-  "MUU|cross50": "2026-11-12",
+  "MUU|cross50": "2026-12-09",
   "MAGX|trough形成中": "2026-11-05",
-  "MU|cross50": "2026-11-12",
+  "MU|cross50": "2026-12-09",
   "009816.TW|cross80": "2026-11-25",
   "009816.TW|sweet": "2026-11-25",
   "0052.TW|cross80": "2026-11-25",
@@ -1056,7 +1056,23 @@
   "美股": 1
  },
  "digest": {
-  "pending": [],
+  "pending": [
+   [
+    "TSLA",
+    "cross50",
+    "跨上 50"
+   ],
+   [
+    "MUU",
+    "cross50",
+    "跨上 50"
+   ],
+   [
+    "MU",
+    "cross50",
+    "跨上 50"
+   ]
+  ],
   "last": "2026-12-08"
  },
  "plan": {
