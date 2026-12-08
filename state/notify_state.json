@@ -478,7 +478,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "VT": {
    "state": "轉折初現",
@@ -492,7 +492,7 @@
    "sweet": false
   },
   "VWRA.L": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -525,7 +525,7 @@
    "sweet": true
   },
   "META": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -609,7 +609,7 @@
    "sweet": false
   },
   "ANTW": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -852,7 +852,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -1056,34 +1056,8 @@
   "美股": 1
  },
  "digest": {
-  "pending": [
-   [
-    "SOXQ",
-    "cross80",
-    "跨上 80"
-   ],
-   [
-    "SOXQ",
-    "sweet",
-    "進入甜蜜點（分數 ≥ 80）"
-   ],
-   [
-    "INTC",
-    "cross80",
-    "跨上 80"
-   ],
-   [
-    "INTC",
-    "sweet",
-    "進入甜蜜點（分數 ≥ 80）"
-   ],
-   [
-    "ANTW",
-    "cross50",
-    "跨上 50"
-   ]
-  ],
-  "last": "2026-12-07"
+  "pending": [],
+  "last": "2026-12-08"
  },
  "plan": {
   "sig": {
@@ -1098,7 +1072,7 @@
   "sent": {
    "MU|plan_sig": "2026-12-02",
    "SNDK|plan_sig": "2026-10-29",
-   "SOXL.L|plan_rb": "2026-12-01",
+   "SOXL.L|plan_rb": "2026-12-08",
    "AMDC|plan_rb": "2026-12-02",
    "SOXL|plan_rb": "2026-12-01",
    "USD|plan_rb": "2026-12-01",
