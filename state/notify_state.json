@@ -84,9 +84,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "0050.TW": {
    "state": "轉折初現",
@@ -183,9 +183,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "00631L.TW": {
    "state": "轉折初現",
@@ -770,7 +770,7 @@
    "sweet": false
   },
   "XYZ": {
-   "state": "轉折初現",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
@@ -836,7 +836,7 @@
    "sweet": false
   },
   "MSTR": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -982,8 +982,8 @@
   "0052.TW|cross50": "2026-12-04",
   "GOOG|cross80": "2026-12-11",
   "GOOG|sweet": "2026-12-11",
-  "GGLL|cross80": "2026-11-16",
-  "GGLL|sweet": "2026-11-20",
+  "GGLL|cross80": "2026-12-11",
+  "GGLL|sweet": "2026-12-11",
   "00941.TW|cross80": "2026-11-25",
   "00941.TW|sweet": "2026-11-25",
   "00995A.TW|cross80": "2026-11-12",
@@ -1064,6 +1064,16 @@
    ],
    [
     "GOOG",
+    "sweet",
+    "進入甜蜜點（分數 ≥ 80）"
+   ],
+   [
+    "GGLL",
+    "cross80",
+    "跨上 80"
+   ],
+   [
+    "GGLL",
     "sweet",
     "進入甜蜜點（分數 ≥ 80）"
    ]
