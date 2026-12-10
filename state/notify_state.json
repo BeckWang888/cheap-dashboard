@@ -377,9 +377,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "PLTR": {
    "state": "強勢谷底",
@@ -525,7 +525,7 @@
    "sweet": true
   },
   "META": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -576,15 +576,15 @@
    "sweet": false
   },
   "AMZN": {
-   "state": "強勢谷底",
+   "state": "重點觀察",
    "heat": "",
    "trough": "已確認",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
-   "sweet": false
+   "sweet": true
   },
   "INTC": {
    "state": "轉折初現",
@@ -686,7 +686,7 @@
    "sweet": false
   },
   "MSFT": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -770,11 +770,11 @@
    "sweet": false
   },
   "XYZ": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
@@ -836,7 +836,7 @@
    "sweet": false
   },
   "MSTR": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -980,8 +980,8 @@
   "00892.TW|cross50": "2026-12-07",
   "AU9901.TW|cross80": "2026-12-04",
   "0052.TW|cross50": "2026-12-04",
-  "GOOG|cross80": "2026-11-16",
-  "GOOG|sweet": "2026-11-20",
+  "GOOG|cross80": "2026-12-11",
+  "GOOG|sweet": "2026-12-11",
   "GGLL|cross80": "2026-11-16",
   "GGLL|sweet": "2026-11-20",
   "00941.TW|cross80": "2026-11-25",
@@ -1056,7 +1056,18 @@
   "美股": 1
  },
  "digest": {
-  "pending": [],
+  "pending": [
+   [
+    "GOOG",
+    "cross80",
+    "跨上 80"
+   ],
+   [
+    "GOOG",
+    "sweet",
+    "進入甜蜜點（分數 ≥ 80）"
+   ]
+  ],
   "last": "2026-12-10"
  },
  "plan": {
