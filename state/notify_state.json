@@ -35,7 +35,7 @@
   },
   "CIBR": {
    "state": "未進便宜區",
-   "heat": "過熱",
+   "heat": "",
    "trough": "",
    "armed": {
     "20": true,
@@ -51,9 +51,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "SMH": {
    "state": "轉折初現",
@@ -432,9 +432,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "MAGX": {
    "state": "轉折初現",
@@ -478,7 +478,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "VT": {
    "state": "轉折初現",
@@ -604,9 +604,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "ANTW": {
    "state": "轉折初現",
@@ -614,7 +614,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -748,11 +748,11 @@
    "sweet": false
   },
   "CRWD": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
@@ -997,10 +997,10 @@
   "MAGX|cross50": "2026-12-04",
   "VT|cross50": "2026-12-05",
   "TSLA|trough已確認": "2026-10-31",
-  "SNDK|cross80": "2026-12-04",
-  "SNDK|sweet": "2026-12-02",
-  "SNXX|cross80": "2026-12-04",
-  "SNXX|sweet": "2026-12-02",
+  "SNDK|cross80": "2026-12-11",
+  "SNDK|sweet": "2026-12-11",
+  "SNXX|cross80": "2026-12-11",
+  "SNXX|sweet": "2026-12-11",
   "ANTW|cross80": "2026-11-20",
   "ANTW|sweet": "2026-11-28",
   "00830.TW|cross80": "2026-12-07",
@@ -1074,6 +1074,26 @@
    ],
    [
     "GGLL",
+    "sweet",
+    "進入甜蜜點（分數 ≥ 80）"
+   ],
+   [
+    "SNDK",
+    "cross80",
+    "跨上 80"
+   ],
+   [
+    "SNDK",
+    "sweet",
+    "進入甜蜜點（分數 ≥ 80）"
+   ],
+   [
+    "SNXX",
+    "cross80",
+    "跨上 80"
+   ],
+   [
+    "SNXX",
     "sweet",
     "進入甜蜜點（分數 ≥ 80）"
    ]
