@@ -306,7 +306,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00662.TW": {
    "state": "轉折初現",
@@ -415,7 +415,7 @@
    "sweet": false
   },
   "SKUU": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -492,7 +492,7 @@
    "sweet": false
   },
   "VWRA.L": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -614,7 +614,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -877,7 +877,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "SSO": {
    "state": "轉折初現",
@@ -1056,19 +1056,8 @@
   "美股": 1
  },
  "digest": {
-  "pending": [
-   [
-    "009816.TW",
-    "cross80",
-    "跨上 80"
-   ],
-   [
-    "009816.TW",
-    "sweet",
-    "進入甜蜜點（分數 ≥ 80）"
-   ]
-  ],
-  "last": "2026-12-09"
+  "pending": [],
+  "last": "2026-12-10"
  },
  "plan": {
   "sig": {
