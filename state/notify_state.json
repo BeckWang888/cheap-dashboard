@@ -35,7 +35,7 @@
   },
   "CIBR": {
    "state": "未進便宜區",
-   "heat": "過熱",
+   "heat": "",
    "trough": "",
    "armed": {
     "20": true,
@@ -476,7 +476,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -748,7 +748,7 @@
    "sweet": false
   },
   "CRWD": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -825,7 +825,7 @@
    "sweet": false
   },
   "COHR": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -1050,7 +1050,7 @@
   "TW": 0
  },
  "groups": {
-  "半導體/AI": 23,
+  "半導體/AI": 24,
   "記憶體": 1,
   "半導體": 1,
   "美股": 1
