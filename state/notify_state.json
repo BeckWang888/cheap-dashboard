@@ -138,7 +138,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -576,7 +576,7 @@
    "sweet": false
   },
   "AMZN": {
-   "state": "重點觀察",
+   "state": "強勢谷底",
    "heat": "",
    "trough": "已確認",
    "armed": {
@@ -584,7 +584,7 @@
     "50": true,
     "80": true
    },
-   "sweet": true
+   "sweet": false
   },
   "INTC": {
    "state": "轉折初現",
@@ -760,7 +760,7 @@
   },
   "V": {
    "state": "未進便宜區",
-   "heat": "",
+   "heat": "過熱",
    "trough": "",
    "armed": {
     "20": true,
