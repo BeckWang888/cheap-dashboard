@@ -78,7 +78,7 @@
    "sweet": false
   },
   "VOO": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -576,15 +576,15 @@
    "sweet": false
   },
   "AMZN": {
-   "state": "強勢谷底",
+   "state": "重點觀察",
    "heat": "",
    "trough": "已確認",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
-   "sweet": false
+   "sweet": true
   },
   "INTC": {
    "state": "轉折初現",
@@ -888,7 +888,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "00647L.TW": {
    "state": "轉折初現",
@@ -899,7 +899,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   }
  },
  "sent": {
