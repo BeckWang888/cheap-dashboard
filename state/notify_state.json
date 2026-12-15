@@ -453,7 +453,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -492,7 +492,7 @@
    "sweet": true
   },
   "VWRA.L": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -781,12 +781,12 @@
    "sweet": false
   },
   "IBKR": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -886,7 +886,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
    "sweet": false
   },
@@ -897,7 +897,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
    "sweet": false
   }
@@ -947,7 +947,7 @@
   "SOXX|cross50": "2026-11-06",
   "SOXL|cross50": "2026-11-06",
   "MUU|cross20": "2026-10-13",
-  "DRAM|cross50": "2026-10-28",
+  "DRAM|cross50": "2026-12-16",
   "MU|cross20": "2026-10-13",
   "SOXQ|cross50": "2026-10-13",
   "SOXL.L|cross50": "2026-11-06",
@@ -1069,6 +1069,11 @@
     "PLTR",
     "trough形成中",
     "月線 MACD 谷底（形成中，強勢谷底・站上年線）"
+   ],
+   [
+    "DRAM",
+    "cross50",
+    "跨上 50"
    ]
   ],
   "last": "2026-12-15"
