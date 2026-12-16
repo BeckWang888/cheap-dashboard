@@ -35,7 +35,7 @@
   },
   "CIBR": {
    "state": "未進便宜區",
-   "heat": "",
+   "heat": "過熱",
    "trough": "",
    "armed": {
     "20": true,
@@ -51,7 +51,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -100,7 +100,7 @@
    "sweet": true
   },
   "SOXX": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -128,7 +128,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -148,14 +148,14 @@
    "heat": "",
    "trough": "",
    "armed": {
-    "20": false,
+    "20": true,
     "50": true,
     "80": true
    },
    "sweet": false
   },
   "SOXL": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -397,7 +397,7 @@
    "heat": "",
    "trough": "",
    "armed": {
-    "20": false,
+    "20": true,
     "50": true,
     "80": true
    },
@@ -432,12 +432,12 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
   "MAGX": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -453,7 +453,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -470,7 +470,7 @@
    "sweet": false
   },
   "SOXQ": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -489,7 +489,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "VWRA.L": {
    "state": "觀察中",
@@ -503,7 +503,7 @@
    "sweet": true
   },
   "SOXL.L": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -529,7 +529,7 @@
    "heat": "",
    "trough": "",
    "armed": {
-    "20": false,
+    "20": true,
     "50": true,
     "80": true
    },
@@ -541,7 +541,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -565,7 +565,7 @@
    "sweet": false
   },
   "MAGS": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -595,7 +595,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "TSM": {
    "state": "觀察中",
@@ -604,7 +604,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -614,7 +614,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -683,7 +683,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "MSFT": {
    "state": "觀察中",
@@ -803,7 +803,7 @@
    "sweet": false
   },
   "BE": {
-   "state": "轉折確認",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
@@ -825,7 +825,7 @@
    "sweet": false
   },
   "COHR": {
-   "state": "轉折確認",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
@@ -917,12 +917,12 @@
   "00708L.TW|cross80": "2026-12-11",
   "00708L.TW|sweet": "2026-12-11",
   "SOXX|cross20": "2026-10-09",
-  "SOXX|confirm": "2026-10-09",
+  "SOXX|confirm": "2026-12-17",
   "SOXL|cross20": "2026-10-09",
-  "SOXL|confirm": "2026-10-09",
+  "SOXL|confirm": "2026-12-17",
   "VT|cross20": "2026-10-09",
   "SOXL.L|cross20": "2026-10-09",
-  "SOXL.L|confirm": "2026-10-09",
+  "SOXL.L|confirm": "2026-12-17",
   "INTC|cross20": "2026-10-09",
   "半導體/AI|group": "2026-10-09",
   "SOXQ|cross20": "2026-10-10",
@@ -1053,7 +1053,7 @@
   "TW": 0
  },
  "groups": {
-  "半導體/AI": 22,
+  "半導體/AI": 21,
   "記憶體": 1,
   "半導體": 1,
   "美股": 1
@@ -1067,6 +1067,21 @@
    ],
    [
     "SKUU",
+    "confirm",
+    "轉折確認"
+   ],
+   [
+    "SOXX",
+    "confirm",
+    "轉折確認"
+   ],
+   [
+    "SOXL",
+    "confirm",
+    "轉折確認"
+   ],
+   [
+    "SOXL.L",
     "confirm",
     "轉折確認"
    ]
@@ -1087,7 +1102,7 @@
    "MU|plan_sig": "2026-12-09",
    "SNDK|plan_sig": "2026-12-12",
    "SOXL.L|plan_rb": "2026-12-08",
-   "AMDC|plan_rb": "2026-12-02",
+   "AMDC|plan_rb": "2026-12-17",
    "SOXL|plan_rb": "2026-12-01",
    "USD|plan_rb": "2026-12-01",
    "GGLL|plan_rb": "2026-12-01",
