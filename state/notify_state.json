@@ -1059,34 +1059,8 @@
   "美股": 1
  },
  "digest": {
-  "pending": [
-   [
-    "00990A.TW",
-    "confirm",
-    "轉折確認"
-   ],
-   [
-    "SKUU",
-    "confirm",
-    "轉折確認"
-   ],
-   [
-    "SOXX",
-    "confirm",
-    "轉折確認"
-   ],
-   [
-    "SOXL",
-    "confirm",
-    "轉折確認"
-   ],
-   [
-    "SOXL.L",
-    "confirm",
-    "轉折確認"
-   ]
-  ],
-  "last": "2026-12-16"
+  "pending": [],
+  "last": "2026-12-17"
  },
  "plan": {
   "sig": {
