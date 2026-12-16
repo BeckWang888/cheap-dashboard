@@ -1,7 +1,7 @@
 {
  "items": {
   "00927.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -9,7 +9,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00929.TW": {
    "state": "轉折初現",
@@ -20,7 +20,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "HACK": {
    "state": "未進便宜區",
@@ -89,7 +89,7 @@
    "sweet": true
   },
   "0050.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -188,7 +188,7 @@
    "sweet": true
   },
   "00631L.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -199,7 +199,7 @@
    "sweet": true
   },
   "00663L.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -210,7 +210,7 @@
    "sweet": true
   },
   "00685L.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -221,7 +221,7 @@
    "sweet": true
   },
   "0052.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -249,9 +249,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
-   "sweet": true
+   "sweet": false
   },
   "00830.TW": {
    "state": "轉折初現",
@@ -262,7 +262,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00941.TW": {
    "state": "觀察中",
@@ -276,7 +276,7 @@
    "sweet": true
   },
   "00990A.TW": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -284,7 +284,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00995A.TW": {
    "state": "轉折初現",
@@ -295,7 +295,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "009816.TW": {
    "state": "觀察中",
@@ -309,7 +309,7 @@
    "sweet": true
   },
   "00662.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -317,10 +317,10 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "009800.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -368,7 +368,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "GOOG": {
    "state": "轉折初現",
@@ -415,7 +415,7 @@
    "sweet": false
   },
   "SKUU": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -628,7 +628,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "TQQQ": {
    "state": "轉折初現",
@@ -855,7 +855,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00670L.TW": {
    "state": "轉折初現",
@@ -869,7 +869,7 @@
    "sweet": false
   },
   "00713.TW": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -909,7 +909,7 @@
   "台股市場|market": "2026-10-03",
   "AU9901.TW|sweet": "2026-12-11",
   "GOOG|confirm": "2026-10-15",
-  "SKUU|confirm": "2026-12-09",
+  "SKUU|confirm": "2026-12-16",
   "IBB|cross20": "2026-10-07",
   "SKUU|cross50": "2026-12-04",
   "00708L.TW|cross20": "2026-10-07",
@@ -943,7 +943,7 @@
   "MSTR|cross20": "2026-10-13",
   "00830.TW|cross20": "2026-10-13",
   "00941.TW|confirm": "2026-11-12",
-  "00990A.TW|confirm": "2026-10-13",
+  "00990A.TW|confirm": "2026-12-16",
   "SOXX|cross50": "2026-11-06",
   "SOXL|cross50": "2026-11-06",
   "MUU|cross20": "2026-10-13",
@@ -1059,7 +1059,18 @@
   "美股": 1
  },
  "digest": {
-  "pending": [],
+  "pending": [
+   [
+    "00990A.TW",
+    "confirm",
+    "轉折確認"
+   ],
+   [
+    "SKUU",
+    "confirm",
+    "轉折確認"
+   ]
+  ],
   "last": "2026-12-16"
  },
  "plan": {
