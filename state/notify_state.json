@@ -7,7 +7,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -35,7 +35,7 @@
   },
   "CIBR": {
    "state": "未進便宜區",
-   "heat": "過熱",
+   "heat": "",
    "trough": "",
    "armed": {
     "20": true,
@@ -45,15 +45,15 @@
    "sweet": false
   },
   "SNDK": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "SMH": {
    "state": "轉折初現",
@@ -97,10 +97,10 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "SOXX": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -128,9 +128,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "TSLA": {
    "state": "轉折初現",
@@ -144,18 +144,18 @@
    "sweet": false
   },
   "AMD": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
    "sweet": false
   },
   "SOXL": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -196,7 +196,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00663L.TW": {
    "state": "轉折初現",
@@ -207,7 +207,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00685L.TW": {
    "state": "轉折初現",
@@ -218,7 +218,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "0052.TW": {
    "state": "轉折初現",
@@ -229,7 +229,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00892.TW": {
    "state": "轉折初現",
@@ -260,7 +260,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -273,7 +273,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00990A.TW": {
    "state": "轉折確認",
@@ -282,7 +282,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -306,7 +306,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "00662.TW": {
    "state": "轉折初現",
@@ -315,7 +315,7 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": false
+    "80": true
    },
    "sweet": false
   },
@@ -393,29 +393,29 @@
    "sweet": false
   },
   "AMDC": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
    "sweet": false
   },
   "MUU": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
    "sweet": false
   },
   "SKUU": {
-   "state": "轉折初現",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -426,15 +426,15 @@
    "sweet": false
   },
   "SNXX": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "MAGX": {
    "state": "轉折初現",
@@ -448,7 +448,18 @@
    "sweet": false
   },
   "DRAM": {
-   "state": "轉折確認",
+   "state": "轉折初現",
+   "heat": "",
+   "trough": "",
+   "armed": {
+    "20": false,
+    "50": false,
+    "80": true
+   },
+   "sweet": false
+  },
+  "MU": {
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -458,19 +469,8 @@
    },
    "sweet": false
   },
-  "MU": {
-   "state": "未進便宜區",
-   "heat": "",
-   "trough": "",
-   "armed": {
-    "20": true,
-    "50": true,
-    "80": true
-   },
-   "sweet": false
-  },
   "SOXQ": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -489,7 +489,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "VWRA.L": {
    "state": "轉折初現",
@@ -503,7 +503,7 @@
    "sweet": true
   },
   "SOXL.L": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -525,11 +525,11 @@
    "sweet": true
   },
   "META": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
@@ -541,7 +541,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -595,7 +595,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "TSM": {
    "state": "觀察中",
@@ -604,9 +604,9 @@
    "armed": {
     "20": false,
     "50": false,
-    "80": true
+    "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "ANTW": {
    "state": "轉折初現",
@@ -672,7 +672,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "WLDU": {
    "state": "轉折初現",
@@ -683,7 +683,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "MSFT": {
    "state": "觀察中",
@@ -748,7 +748,7 @@
    "sweet": false
   },
   "CRWD": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -792,7 +792,7 @@
    "sweet": false
   },
   "LLY": {
-   "state": "觀察中",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -803,7 +803,7 @@
    "sweet": false
   },
   "BE": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -825,7 +825,7 @@
    "sweet": false
   },
   "COHR": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -888,7 +888,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "00647L.TW": {
    "state": "觀察中",
@@ -899,7 +899,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   }
  },
  "sent": {
@@ -965,7 +965,7 @@
   "SOXL|cross80": "2026-11-16",
   "SOXL|sweet": "2026-11-24",
   "INTC|cross80": "2026-12-08",
-  "INTC|sweet": "2026-12-08",
+  "INTC|sweet": "2026-12-17",
   "SOXX|sweet": "2026-11-24",
   "GGLL|cross50": "2026-12-02",
   "GOOG|cross50": "2026-10-17",
@@ -1053,13 +1053,19 @@
   "TW": 0
  },
  "groups": {
-  "半導體/AI": 21,
+  "半導體/AI": 26,
   "記憶體": 1,
   "半導體": 1,
   "美股": 1
  },
  "digest": {
-  "pending": [],
+  "pending": [
+   [
+    "INTC",
+    "sweet",
+    "進入甜蜜點（分數 ≥ 80）"
+   ]
+  ],
   "last": "2026-12-17"
  },
  "plan": {
