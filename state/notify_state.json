@@ -133,7 +133,7 @@
    "sweet": false
   },
   "TSLA": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -814,7 +814,7 @@
    "sweet": false
   },
   "VST": {
-   "state": "重點觀察",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "形成中",
    "armed": {
@@ -827,7 +827,7 @@
   "COHR": {
    "state": "未進便宜區",
    "heat": "",
-   "trough": "",
+   "trough": "形成中",
    "armed": {
     "20": true,
     "50": true,
