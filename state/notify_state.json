@@ -17,7 +17,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -35,7 +35,7 @@
   },
   "CIBR": {
    "state": "未進便宜區",
-   "heat": "嚴重過熱",
+   "heat": "過熱",
    "trough": "",
    "armed": {
     "20": true,
@@ -182,7 +182,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -237,7 +237,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": false,
+    "50": true,
     "80": true
    },
    "sweet": false
@@ -376,7 +376,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -415,7 +415,7 @@
    "sweet": false
   },
   "SKUU": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -437,7 +437,7 @@
    "sweet": false
   },
   "MAGX": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -565,7 +565,7 @@
    "sweet": false
   },
   "MAGS": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -653,7 +653,7 @@
    "sweet": false
   },
   "QQQI": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -697,7 +697,7 @@
    "sweet": false
   },
   "CRM": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -770,7 +770,7 @@
    "sweet": false
   },
   "XYZ": {
-   "state": "轉折初現",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
@@ -814,7 +814,7 @@
    "sweet": false
   },
   "VST": {
-   "state": "強勢谷底",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "形成中",
    "armed": {
@@ -827,7 +827,7 @@
   "COHR": {
    "state": "未進便宜區",
    "heat": "",
-   "trough": "",
+   "trough": "形成中",
    "armed": {
     "20": true,
     "50": true,
@@ -967,8 +967,8 @@
   "INTC|cross80": "2026-12-08",
   "INTC|sweet": "2026-12-17",
   "SOXX|sweet": "2026-11-24",
-  "GGLL|cross50": "2026-12-02",
-  "GOOG|cross50": "2026-10-17",
+  "GGLL|cross50": "2026-12-22",
+  "GOOG|cross50": "2026-12-22",
   "SOXQ|cross80": "2026-12-08",
   "SOXQ|sweet": "2026-12-08",
   "SOXL.L|cross80": "2026-11-16",
@@ -1066,7 +1066,18 @@
   "半導體": 1
  },
  "digest": {
-  "pending": [],
+  "pending": [
+   [
+    "GGLL",
+    "cross50",
+    "跨上 50"
+   ],
+   [
+    "GOOG",
+    "cross50",
+    "跨上 50"
+   ]
+  ],
   "last": "2026-12-22"
  },
  "plan": {
