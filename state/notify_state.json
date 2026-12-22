@@ -1068,29 +1068,8 @@
   "美股": 1
  },
  "digest": {
-  "pending": [
-   [
-    "GGLL",
-    "cross50",
-    "跨上 50"
-   ],
-   [
-    "GOOG",
-    "cross50",
-    "跨上 50"
-   ],
-   [
-    "SKUU",
-    "confirm",
-    "轉折確認"
-   ],
-   [
-    "ANTW",
-    "confirm",
-    "轉折確認"
-   ]
-  ],
-  "last": "2026-12-22"
+  "pending": [],
+  "last": "2026-12-23"
  },
  "plan": {
   "sig": {
