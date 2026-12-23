@@ -45,7 +45,7 @@
    "sweet": false
   },
   "SNDK": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -61,13 +61,13 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
   },
   "QQQ": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -105,7 +105,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -160,7 +160,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -171,13 +171,13 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
   },
   "GGLL": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -371,7 +371,7 @@
    "sweet": true
   },
   "GOOG": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -426,7 +426,7 @@
    "sweet": false
   },
   "SNXX": {
-   "state": "轉折確認",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
@@ -508,7 +508,7 @@
    "trough": "",
    "armed": {
     "20": false,
-    "50": true,
+    "50": false,
     "80": true
    },
    "sweet": false
@@ -536,7 +536,7 @@
    "sweet": false
   },
   "LITE": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -555,7 +555,7 @@
     "50": false,
     "80": false
    },
-   "sweet": false
+   "sweet": true
   },
   "SPCX": {
    "state": "",
@@ -598,7 +598,7 @@
    "sweet": false
   },
   "TSM": {
-   "state": "轉折初現",
+   "state": "觀察中",
    "heat": "",
    "trough": "",
    "armed": {
@@ -609,9 +609,9 @@
    "sweet": false
   },
   "ANTW": {
-   "state": "強勢谷底",
+   "state": "未進便宜區",
    "heat": "",
-   "trough": "形成中",
+   "trough": "",
    "armed": {
     "20": true,
     "50": true,
@@ -631,7 +631,7 @@
    "sweet": true
   },
   "TQQQ": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -642,7 +642,7 @@
    "sweet": false
   },
   "QLD": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -653,7 +653,7 @@
    "sweet": false
   },
   "QQQI": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -760,7 +760,7 @@
   },
   "V": {
    "state": "未進便宜區",
-   "heat": "",
+   "heat": "過熱",
    "trough": "",
    "armed": {
     "20": true,
@@ -770,7 +770,7 @@
    "sweet": false
   },
   "XYZ": {
-   "state": "轉折初現",
+   "state": "未進便宜區",
    "heat": "",
    "trough": "",
    "armed": {
@@ -825,11 +825,11 @@
    "sweet": false
   },
   "COHR": {
-   "state": "未進便宜區",
+   "state": "轉折初現",
    "heat": "",
    "trough": "",
    "armed": {
-    "20": true,
+    "20": false,
     "50": true,
     "80": true
    },
@@ -844,7 +844,7 @@
     "50": false,
     "80": false
    },
-   "sweet": true
+   "sweet": false
   },
   "009826.TW": {
    "state": "轉折初現",
@@ -858,7 +858,7 @@
    "sweet": false
   },
   "00670L.TW": {
-   "state": "未進便宜區",
+   "state": "轉折確認",
    "heat": "",
    "trough": "",
    "armed": {
@@ -1062,9 +1062,10 @@
   "TW": 0
  },
  "groups": {
-  "半導體/AI": 20,
+  "半導體/AI": 22,
   "記憶體": 1,
-  "半導體": 1
+  "半導體": 1,
+  "美股": 1
  },
  "digest": {
   "pending": [
@@ -1114,8 +1115,8 @@
   "sent": {
    "MU|plan_sig": "2026-12-09",
    "SNDK|plan_sig": "2026-12-12",
-   "SOXL.L|plan_rb": "2026-12-17",
-   "AMDC|plan_rb": "2026-12-17",
+   "SOXL.L|plan_rb": "2026-12-24",
+   "AMDC|plan_rb": "2026-12-24",
    "SOXL|plan_rb": "2026-12-18",
    "USD|plan_rb": "2026-12-18",
    "GGLL|plan_rb": "2026-12-19",
