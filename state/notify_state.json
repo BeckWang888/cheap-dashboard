@@ -1069,19 +1069,8 @@
   "半導體": 1
  },
  "digest": {
-  "pending": [
-   [
-    "QQQ",
-    "confirm",
-    "轉折確認"
-   ],
-   [
-    "INTC",
-    "confirm",
-    "轉折確認"
-   ]
-  ],
-  "last": "2026-12-25"
+  "pending": [],
+  "last": "2026-12-26"
  },
  "plan": {
   "sig": {
